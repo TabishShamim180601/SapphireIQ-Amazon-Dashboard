@@ -10,7 +10,7 @@ The workbook covers 10,000 orders from 1 January 2024 through 30 August 2026. Al
 
 ## 3. Data preparation
 
- - The source was Sheet1 in Amazon Sales Data India.xlsx, cells A1:M10001. I checked all 13 columns for missing values, compared entire rows for duplicates and counted distinct Order_ID values. There were no missing values, no duplicate rows and 10,000 unique IDs. I kept every record without filling or deleting values.
+ - The source was Sheet1 in Amazon Sales Data India.xlsx. I checked all 13 columns for missing values, compared entire rows for duplicates and counted distinct Order_ID values. There were no missing values, no duplicate rows and 10,000 unique IDs. I kept every record without filling or deleting values.
 
  - I converted ISO date text to Excel dates. Order IDs, category, product, payment method, fulfillment, status and shipping state remain text. Quantity is a whole number. Prices, sales and profit are numeric INR amounts. Discount_Pct is a decimal formatted as a percentage.
 
@@ -34,7 +34,10 @@ The workbook covers 10,000 orders from 1 January 2024 through 30 August 2026. Al
 
 ## 5. Dashboard preview
 
-<img width="240" height="553" alt="dashboard" src="https://github.com/user-attachments/assets/caef9ee0-3913-49ff-924d-90fb9b4a9da7" />
+<img width="871" height="652" alt="dashboard1" src="https://github.com/user-attachments/assets/2cc2dc92-a8d8-409e-89fc-1b3cc3880ce7" />
+<img width="873" height="501" alt="dashboard2" src="https://github.com/user-attachments/assets/4e553b8f-7b34-4a5e-897b-5aec7af61f63" />
+<img width="870" height="477" alt="dashboard3" src="https://github.com/user-attachments/assets/f40a6388-5a88-480f-be1d-5f19d0b3bd68" />
+<img width="870" height="465" alt="dashboard4" src="https://github.com/user-attachments/assets/b6c9b278-6f95-4cac-84b5-d8e43b0fb806" />
 
 ## 6. Key findings
 
