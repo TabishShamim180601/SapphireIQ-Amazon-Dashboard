@@ -34,7 +34,7 @@ The workbook covers 10,000 orders from 1 January 2024 through 30 August 2026. Al
 
 ## 5. Dashboard preview
 
-
+<img width="240" height="553" alt="dashboard" src="https://github.com/user-attachments/assets/caef9ee0-3913-49ff-924d-90fb9b4a9da7" />
 
 ## 6. Key findings
 
